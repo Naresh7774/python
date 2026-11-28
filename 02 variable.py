@@ -1,5 +1,4 @@
 num_servers = 10  # This is an inline comment
-# This a comment
 a = 10
 
 # Multi line string
